@@ -16,6 +16,6 @@ You will need these modules:
 
 ## Embedding the Engine
 
-You just have to implement some virtual functions and forward your input events to the engine. Ok, it isn't this simple, but this tutorial will guide you the through the following steps.
+You just have to implement some virtual functions and forward your input events to the engine. Ok, it isn't this simple, but this tutorial will guide you the through the required steps.
 
 Some time in the near future...
