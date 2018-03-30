@@ -1,15 +1,15 @@
-## Main folders
+## Main Folders
 
 The source contains the following folders:
 * **Documentation:** Here you can find some documentation related stuff, like images.
 * **Make:** Everything related to building the engine. No source code found here.
 * **Source:** The source code. See the following sections for details.
 
-## Source modules
+## Source Modules
 
 You can find some subfolders under the **Source** folder. Every folder contains a separate compilation unit (module).
 
-### Core modules
+### Core Modules
 
 * **NodeEngine:** This module contains the code for the main engine. It implements the main logical and persistance layer of the application. No User Interface related codes found here.
 * **NodeUIEngine:** This module is responsible for User Interface and Event handling. It is a platform independent layer, every platform specific operation is handled by interfaces.
