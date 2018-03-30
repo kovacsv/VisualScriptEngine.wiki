@@ -1,5 +1,3 @@
-# Building the Engine
-
 ## Building on Windows
 
 ### Visual Studio 2015
