@@ -1,1 +1,9 @@
 In this tutorial we will learn how to create a simple application which embeds VisualScriptEngine. Before reading this tutorial I highly recommend you to understand the [[Source Structure]] and [[Building the Engine]] pages.
+
+## Building the Engine
+
+Follow the steps on the [[Building the Engine]] page. You will need only the Core modules, but if you are on windows, it is highly recommended to windows related modules, too.
+
+## Linking the Core Modules to your Application
+
+As the result of the previous step some library files are created. You have to link these to your application. Additionally you have to add the Header folders of the Core modules to your applications include path.
