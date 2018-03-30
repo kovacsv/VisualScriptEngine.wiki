@@ -3,6 +3,6 @@
 ## Documentation
 
 Here you can find some basic documentation:
-* [[Building VisualScriptEngine]]
-* [[Source Module Structure]]
+* [[Source Structure]]
+* [[Building the Engine]]
 * [[Embedding Tutorial]] 
