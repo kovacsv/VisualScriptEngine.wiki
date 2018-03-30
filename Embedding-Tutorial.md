@@ -2,8 +2,14 @@ In this tutorial we will learn how to create a simple application which embeds V
 
 ## Building the Engine
 
-Follow the steps on the [[Building the Engine]] page. You will need only the Core modules, but if you are on windows, it is highly recommended to complie the windows related modules, too.
+Follow the steps on the [[Building the Engine]] page. You will need only the Core modules, but if you are on windows, it is highly recommended to compile the windows related modules, too.
 
-## Linking the Core Modules to your Application
+## Linking the Engine to your Application
 
 As the result of the previous step some binary library files are created. You have to link these to your application. Of course you have to add the Header folders of the Core modules to your applications include path.
+
+You will need these modules:
+* NodeEngine
+* NodeUIEngine
+* BuiltInNodes (optional, but recommended)
+* WindowsAppSupport (optional, only if you are on windows, and don't want to do a lot of coding yourself)
