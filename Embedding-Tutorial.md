@@ -6,7 +6,7 @@ Follow the steps on the [[Building the Engine]] page. You will need only the Cor
 
 ## Linking the Engine to your Application
 
-As the result of the previous step some binary library files are created. You have to link these to your application. Of course you have to add the Header folders of the Core modules to your applications include path.
+As the result of the previous step some binary library files are created. You have to link these to your application. Of course you have to add the Header folders of the modules to your applications include path.
 
 You will need these modules:
 * NodeEngine
