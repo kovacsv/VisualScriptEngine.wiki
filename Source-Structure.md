@@ -9,7 +9,7 @@ The source contains the following folders:
 
 You can find some subfolders under the **Source** folder. Every folder contains a separate compilation unit (module).
 
-### Code modules
+### Core modules
 
 * **NodeEngine:** This module contains the code for the main engine. It implements the main logical and persistance layer of the application. No User Interface related codes found here.
 * **NodeUIEngine:** This module is responsible for User Interface and Event handling. It is a platform independent layer, every platform specific operation is handled by interfaces.
@@ -18,7 +18,7 @@ You can find some subfolders under the **Source** folder. Every folder contains 
 ### Test Modules
 
 * **TestFramework:** This is a very simple unit testing framework used by the tests.
-* **NodeEngineTest:** This contains the test files for all of the core modules. The result of this module is an executable files.
+* **NodeEngineTest:** This is a platform independent automated test executable for all of the core modules.
 
 ### Application Modules
 * **WindowsAppSupport:** This module contains some windows implementations of the required interfaces. If you would like to use the engine on windows, these codes can help you a lot.
