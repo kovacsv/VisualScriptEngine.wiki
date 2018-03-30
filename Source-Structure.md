@@ -1,5 +1,3 @@
-# Source Structure
-
 ## Main folders
 
 The source contains the following folders:
