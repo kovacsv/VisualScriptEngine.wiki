@@ -4,5 +4,5 @@
 
 Here you can find some basic documentation:
 * [[Building VisualScriptEngine]]
-* [[Folder and Module Structure]]
+* [[Source Module Structure]]
 * [[Embedding Tutorial]] 
