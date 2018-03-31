@@ -25,4 +25,4 @@ First of all you have to include the main entry point file for the engine.
 
 Now you have to implement some interfaces.
 
-Will be continued...
+_To be continued..._
