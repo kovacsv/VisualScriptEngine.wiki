@@ -103,6 +103,10 @@ public:
 
 When you implemented all of the above interfaces, you need one more implementation to get all of these together. The below implementation can do the job for you.
 
+Some notes on the functions:
+* **OnValuesRecalculated:** This function is called if any node is recalculated because of a user interaction.
+* **OnRedrawRequest:** This function is called when the engine made some drawing on the offscreen context. In this case you have to fire a paint event, and blit the content of your offscreen context to an onscreen one.
+
 ```cpp
 class MyNodeUIEnvironment : public NUIE::NodeUIEnvironment
 {
