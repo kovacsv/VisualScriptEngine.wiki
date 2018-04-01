@@ -23,8 +23,6 @@ First of all you have to include the main entry point file for the engine.
 #include "NodeEditor.hpp"
 ```
 
-Now you have to implement some interfaces.
-
 ### NUIE::DrawingContext
 
 This interface is responsible for all drawing operations. You have to implement all of the draw methods for primitives. If you use windows, you can found some implementations in the WindowsAppSupport module.
