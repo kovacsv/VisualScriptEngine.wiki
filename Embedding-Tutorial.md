@@ -109,7 +109,7 @@ public:
         drawingContext (),
         skinParams (),
         eventHandlers (),
-        evaluationEnv (nullptr)ű
+        evaluationEnv (nullptr)
     {
     
     }
