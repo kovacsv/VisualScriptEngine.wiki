@@ -14,7 +14,7 @@ You will need these modules:
 * BuiltInNodes (optional, but recommended)
 * WindowsAppSupport (optional, only if you are on windows, and don't want to do a lot of coding yourself)
 
-## Embedding the Engine
+## Implementing Platform Dependent Interfaces
 
 You just have to implement some virtual functions and forward your input events to the engine. Ok, it isn't that simple, but this tutorial will guide you the through the required steps.
 
@@ -163,5 +163,7 @@ private:
     NE::EvaluationEnv           evaluationEnv;
 };
 ```
+
+## Embedding the Engine
 
 _To be continued..._
