@@ -16,12 +16,7 @@ You will need these modules:
 
 ## Implementing Platform Dependent Interfaces
 
-First of all you have to include the main entry point file for the engine.
-```cpp
-#include "NodeEditor.hpp"
-```
-
-Now You have to implement the below platform dependent interfaces.
+First of all you have to include the `NodeEditor.hpp` file in your application. The next step is to implement the below platform dependent interfaces to make the engine well integrated with your system.
 
 ### NUIE::DrawingContext
 
