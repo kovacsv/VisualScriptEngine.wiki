@@ -16,12 +16,12 @@ You will need these modules:
 
 ## Implementing Platform Dependent Interfaces
 
-You just have to implement some virtual functions and forward your input events to the engine. Ok, it isn't that simple, but this tutorial will guide you the through the required steps.
-
 First of all you have to include the main entry point file for the engine.
 ```cpp
 #include "NodeEditor.hpp"
 ```
+
+Now You have to implement the below platform dependent interfaces.
 
 ### NUIE::DrawingContext
 
