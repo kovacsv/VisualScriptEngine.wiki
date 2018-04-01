@@ -1,4 +1,5 @@
 These are the most important concepts in the engine:
-* **Node:** ...
+* **Node:** A node is basically a box which can calculate some output values from some input values.
+* **Slot:** A slot is where you can connect other nodes to make the data flow through the whole graph.
 
 ![](https://raw.githubusercontent.com/kovacsv/VisualScriptEngine/master/Documentation/Tutorial/Basics01.png)
