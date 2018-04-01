@@ -33,7 +33,7 @@ This interface is responsible for all drawing operations. You have to implement 
 
 ### NUIE::SkinParams
 
-This interface is responsible for the theme of the drawing. You can set colors, fonts, line weights and so on. There is a default implementation called `NUIE::DefaultSkinParams`. You can use this if you don't want to customize the drawings.
+This interface is responsible for the theme of the drawing. You can set colors, fonts, line weights and so on. There is a default implementation called `NUIE::DefaultSkinParams`. You can use this if you don't want to customize the look of the drawings.
 
 ### NUIE::EventHandlers
 
