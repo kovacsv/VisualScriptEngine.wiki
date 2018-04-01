@@ -1,4 +1,4 @@
-In this tutorial we will learn how to create a simple application which embeds VisualScriptEngine. Before reading this tutorial I highly recommend you to understand the [[Source Structure]] and [[Building the Engine]] pages.
+In this tutorial we will learn how to create a simple application which embeds VisualScriptEngine. Before reading this tutorial I highly recommend you to understand the [[Basic Concepts]], the [[Source Structure]] and [[Building the Engine]] pages.
 
 ## Building the Engine
 
