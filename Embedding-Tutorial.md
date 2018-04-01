@@ -99,4 +99,65 @@ public:
 };
 ```
 
+### NUIE::NodeUIEnvironment
+
+When you implemented all of the above interfaces, you need one more implementation to get all of these together. The below implementation can do the job for you.
+
+```cpp
+class MyNodeUIEnvironment : public NUIE::NodeUIEnvironment
+{
+public:
+    MyNodeUIEnvironment () :
+        NUIE::NodeUIEnvironment (),
+        drawingContext (),
+        skinParams (),
+        eventHandlers (),
+        evaluationEnv (nullptr)ű
+    {
+    
+    }
+
+    virtual NUIE::DrawingContext& GetDrawingContext () override
+    {
+        return drawingContext;
+    }
+
+    virtual NUIE::SkinParams& GetSkinParams () override
+    {
+        return skinParams;
+    }
+    
+    virtual NE::EvaluationEnv& GetEvaluationEnv () override
+    {
+        return evaluationEnv;
+    }
+
+    virtual void OnValuesRecalculated () override
+    {
+        
+    }
+
+    virtual void OnRedrawRequest () override
+    {
+
+    }
+
+    virtual NUIE::EventHandlers& GetEventHandlers () override
+    {
+        return eventHandlers;
+    }
+
+    virtual void OnSelectionChanged () override
+    {
+        
+    }
+
+private:
+    MyDrawingContext            drawingContext;
+    NUIE::DefaultSkinParams     skinParams;
+    MyEventHandlers             eventHandlers;
+    NE::EvaluationEnv           evaluationEnv;
+};
+```
+
 _To be continued..._
