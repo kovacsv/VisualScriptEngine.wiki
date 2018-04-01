@@ -25,6 +25,12 @@ First of all you have to include the main entry point file for the engine.
 
 Now you have to implement some interfaces.
 
+### NUIE::DrawingContext
+
+This interface is responsible for all drawing operations. You have to implement all of the draw methods for primitives. If you use windows, you can found some implementations in the WindowsAppSupport module.
+
+**Important note:** The context should be offscreen, because the engine usually draws on this context outside of the paint event. You should blit the content of this context in your applications paint event when the engine notifies you that the drawing is ready.
+
 ### NUIE::EventHandlers
 
 This interface is responsible for platform-dependent event handler implementations. The engine can call these functions anytime during user interactions. For this tutorial it is completely OK if we provide the default implementation for all of the functions.
