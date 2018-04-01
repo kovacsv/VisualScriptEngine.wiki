@@ -144,11 +144,6 @@ public:
         return eventHandlers;
     }
 
-    virtual void OnSelectionChanged () override
-    {
-        
-    }
-
 private:
     MyDrawingContext            drawingContext;
     NUIE::DefaultSkinParams     skinParams;
