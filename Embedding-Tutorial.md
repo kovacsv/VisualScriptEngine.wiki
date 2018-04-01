@@ -30,7 +30,7 @@ Now you have to implement some interfaces.
 This interface is responsible for platform-dependent event handler implementations. The engine can call these functions anytime during user interactions. For this tutorial it is completely OK if we provide the default implementation for all of the functions.
 
 Later, you have to implement two types of handlers:
-* **OnContextMenu:** The engine calls these function when a context menu should appear over the blank are, or over a node or slot.
+* **OnContextMenu:** The engine calls these function when a context menu should appear over the blank area, or over a node or slot.
 * **OnParameterSettings:** The engine calls this function if a node parameter settings dialog should appear.
 
 ```cpp
