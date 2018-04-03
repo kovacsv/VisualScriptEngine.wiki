@@ -3,7 +3,7 @@
 ### Visual Studio 2015
 
 You can build all of the modules with Visual Studio by following these steps.
-* Build wxWidgets:
+* Build wxWidgets (only if you want to build the test application):
   * Download wxWidgets 3.1.0 installer from [here](https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.0/wxMSW-3.1.0-Setup.exe).
   * Install wxWidgets to the default location (C:\wxWidgets-3.1.0).
   * Open the solution from C:\wxWidgets-3.1.0\build\msw\wx_vc12.sln.
