@@ -85,7 +85,8 @@ public:
         return nullptr;
     }
 
-    virtual bool OnParameterSettings (NUIE::NodeParameterAccessorPtr paramAccessor) override
+    virtual bool OnParameterSettings (
+        NUIE::NodeParameterAccessorPtr paramAccessor) override
     {
         return false;
     }
