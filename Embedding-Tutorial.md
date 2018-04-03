@@ -20,7 +20,7 @@ First of all you have to include the `NodeEditor.hpp` file in your application. 
 
 ### NUIE::DrawingContext
 
-This interface is responsible for all drawing operations. You have to implement all of the draw methods for primitives. If you use windows, you can found some implementations in the WindowsAppSupport module.
+This interface is responsible for all drawing operations. You have to implement all of the draw methods for primitives. If you use windows, you can find some implementations in the WindowsAppSupport module.
 
 **Important note:** The context should be offscreen, because the engine usually draws on this context outside of the paint event. You should blit the content of this context in your applications paint event when the engine notifies you that the drawing is ready.
 
