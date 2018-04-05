@@ -14,6 +14,8 @@ You will need these modules:
 * BuiltInNodes (optional, but recommended)
 * WindowsAppSupport (optional, only if you are on windows, and don't want to do a lot of coding yourself)
 
+Of course you can skip this step, and use the sources directly in your application.
+
 ## Implementing Platform Dependent Interfaces
 
 First of all you have to include the `NUIE_NodeEditor.hpp` file in your application. The next step is to implement the below platform dependent interfaces to make the engine well integrated with your system.
