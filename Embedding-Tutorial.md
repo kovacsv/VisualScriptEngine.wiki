@@ -87,6 +87,16 @@ public:
         return nullptr;
     }
 
+    virtual NUIE::CommandPtr OnContextMenu (
+        NUIE::NodeUIManager& uiManager,
+        NUIE::NodeUIEnvironment& env,
+        const NUIE::Point& position,
+        const NUIE::UINodeGroupPtr& group,
+        const NUIE::CommandStructure& commands) override
+    {
+        return nullptr;
+    }
+
     virtual bool OnParameterSettings (
         NUIE::NodeParameterAccessorPtr paramAccessor) override
     {
