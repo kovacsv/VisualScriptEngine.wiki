@@ -20,15 +20,19 @@ Of course you can skip this step, and use the sources directly in your applicati
 
 First of all you have to include the `NUIE_NodeEditor.hpp` file in your application. The next step is to implement the below platform dependent interfaces to make the engine well integrated with your system.
 
+### NUIE::StringSettings
+
+This interface is responsible for providing rules for string conversions inside nodes. There is a default implementation called `NE::DefaultStringSettings`.
+
+### NUIE::SkinParams
+
+This interface is responsible for the theme of the drawing. You can set colors, fonts, line weights and so on. There is a default implementation called `NUIE::DefaultSkinParams`. You can use this if you don't want to customize the look of the drawings.
+
 ### NUIE::DrawingContext
 
 This interface is responsible for all drawing operations. You have to implement all of the draw methods for primitives. If you use windows, you can find some implementations in the WindowsAppSupport module.
 
 **Important note:** The context should be offscreen, because the engine usually draws on this context outside of the paint event. You should blit the content of this context in your applications paint event when the engine notifies you that the drawing is ready.
-
-### NUIE::SkinParams
-
-This interface is responsible for the theme of the drawing. You can set colors, fonts, line weights and so on. There is a default implementation called `NUIE::DefaultSkinParams`. You can use this if you don't want to customize the look of the drawings.
 
 ### NUIE::EventHandlers
 
