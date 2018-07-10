@@ -119,17 +119,18 @@ class MyNodeUIEnvironment : public NUIE::NodeUIEnvironment
 public:
     MyNodeUIEnvironment () :
         NUIE::NodeUIEnvironment (),
-        drawingContext (),
+        stringSettings (L'.', L',', 2),
         skinParams (),
         eventHandlers (),
-        evaluationEnv (nullptr)
+        evaluationEnv (nullptr),
+        nodeEditorControl ()
     {
     
     }
 
-    virtual NUIE::DrawingContext& GetDrawingContext () override
+    virtual const NE::StringSettings& GetStringSettings () override
     {
-        return drawingContext;
+        return stringSettings;
     }
 
     virtual NUIE::SkinParams& GetSkinParams () override
@@ -137,6 +138,11 @@ public:
         return skinParams;
     }
     
+    virtual NUIE::DrawingContext& GetDrawingContext () override
+    {
+        return drawingContext;
+    }
+
     virtual NE::EvaluationEnv& GetEvaluationEnv () override
     {
         return evaluationEnv;
@@ -158,8 +164,9 @@ public:
     }
 
 private:
-    MyDrawingContext            drawingContext;
+    NE::BasicStringSettings     stringSettings;
     NUIE::DefaultSkinParams     skinParams;
+    MyDrawingContext            drawingContext;
     MyEventHandlers             eventHandlers;
     NE::EvaluationEnv           evaluationEnv;
 };
