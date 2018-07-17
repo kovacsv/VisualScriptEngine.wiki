@@ -178,4 +178,6 @@ private:
 
 ## Embedding the Engine
 
-_To be continued..._
+When all of the above interfaces are implemented, you have to create a `NUIE::NodeEditor` instance somewhere in your application, and forward all of your user inputs to this instance.
+
+You can see an example on embedding the engine on Windows in the WindowsEmbeddingDemo folder.
