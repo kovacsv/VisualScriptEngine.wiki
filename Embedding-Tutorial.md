@@ -180,4 +180,4 @@ private:
 
 When all of the above interfaces are implemented, you have to create a `NUIE::NodeEditor` instance somewhere in your application, and forward all of your user inputs to this instance.
 
-You can see an example on embedding the engine on Windows in the WindowsEmbeddingDemo folder. Currently the demo only available on Windows, but the basics are the same for all operating systems.
+You can see an example on embedding the engine on Windows in the WindowsEmbeddingDemo folder. Currently the demo is only available on Windows, but the basics are the same for all operating systems.
