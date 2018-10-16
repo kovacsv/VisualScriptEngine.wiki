@@ -3,9 +3,10 @@
 ### Visual Studio 2017
 
 You can build all of the modules with Visual Studio by following these steps.
-* Run the `Tools/GetDependencies.py` python script.
 * Build wxWidgets.
-  * Open the solution from `Dependencies/wxWidgets-3.1.1/build/msw/wx_vc15.sln`.
+  * [Download installer from here](https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.1/wxMSW-3.1.1-Setup.exe).
+  * Install it in the default location (`C:\wxWidgets-3.1.1`).
+  * Open the solution from `C:\wxWidgets-3.1.1\build\msw\wx_vc15.sln`.
   * Build with Debug/x64 and Release/x64 configuration.
 * Build VisualScriptEngine:
   * Open the solution from `VisualScriptEngine/Make/VS/VisualScript.sln`.
