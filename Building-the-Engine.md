@@ -8,8 +8,8 @@ You can build all of the modules with Visual Studio by following these steps.
   * Install it in the default location.
   * Open the solution from `build\msw\wx_vc15.sln`.
   * Build with Debug/x64 and Release/x64 configuration.
-  * Set the `WXWIDGETS_DIR` environment variable to the installation folder (by default C:\wxWidgets-3.1.1);
 * Build VisualScriptEngine:
+  * Set the `WXWIDGETS_DIR` environment variable to the wxWidgets installation folder (by default C:\wxWidgets-3.1.1).
   * Open the solution from `VisualScriptEngine\Make\VS\VisualScript.sln`.
   * Build the solution.
 
