@@ -15,7 +15,7 @@ You can build all of the modules with Visual Studio by following these steps.
 
 ### Other compilers
 
-The following compilers are tested for the core modules:
+The following compilers are tested for the core modules.
 * Windows
   * Visual Studio 2017
 * Linux
