@@ -9,12 +9,17 @@ You can build all of the modules with Visual Studio by following these steps.
   * Build with Debug/x64 and Release/x64 configuration.
 * Build VisualScriptEngine:
   * Set the `WXWIDGETS_DIR` environment variable to the wxWidgets installation folder (by default C:\wxWidgets-3.1.1).
-  * Open the solution from `VisualScriptEngine\Make\VS\VisualScript.sln`.
+  * Generate project files with cmake to the `Build` directory.
+  * Open the solution from `Build\VisualScriptEngine.sln`.
   * Build the solution.
 
-### GCC
+### Other compilers
 
-The GCC compilation happens with a makefile. It only works for the core modules.
-* Build VisualScriptEngine:
-  * Navigate to the `VisualScriptEngine\Make\GCC` folder.
-  * Type `make`.
+The following compilers are tested for the core modules:
+* Windows
+  * Visual Studio 2017
+* Linux
+  * gcc-7
+  * clang-5.0
+* OSX
+  * XCode 10
