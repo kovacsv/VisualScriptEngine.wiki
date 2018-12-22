@@ -114,6 +114,7 @@ public:
 When you implemented all of the above interfaces, you need one more implementation to get all of these together. The below implementation can do the job for you.
 
 Some notes on the functions:
+* **OnEvaluationBegin/OnEvaluationEnd:** Called when the main calculation algorithm is beginning and ending. You may want to change the cursor to busy, or something like this.
 * **OnValuesRecalculated:** This function is called if any node is recalculated because of a user interaction.
 * **OnRedrawRequested:** This function is called when the engine made some drawing on the offscreen context. In this case you have to fire a paint event, and blit the content of your offscreen context to an onscreen one.
 
