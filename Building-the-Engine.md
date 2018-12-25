@@ -4,7 +4,7 @@
 
 You can build all of the modules with Visual Studio by following these steps.
 * Build wxWidgets.
-  * [Download and install wxWidgets from here](https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.2/wxMSW-3.1.2-Setup.exe).
+  * [Download and install wxWidgets v3.1.2 from here](https://github.com/wxWidgets/wxWidgets/releases/download/v3.1.2/wxMSW-3.1.2-Setup.exe).
   * Open the solution from `build\msw\wx_vc15.sln` from the wxWidgets installation folder.
   * Build with Debug/x64 and Release/x64 configuration.
 * Build VisualScriptEngine:
