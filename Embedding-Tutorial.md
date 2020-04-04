@@ -147,6 +147,11 @@ public:
     {
         return drawingContext;
     }
+    
+    virtual double GetWindowScale () override
+    {
+        return 1.0;
+    }
 
     virtual NE::EvaluationEnv& GetEvaluationEnv () override
     {
