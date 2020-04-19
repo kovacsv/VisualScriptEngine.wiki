@@ -23,4 +23,3 @@ You can find some subfolders under the **Source** folder. Every folder contains 
 ### Application Modules
 * **WindowsAppSupport:** This module contains some windows implementations of the required interfaces. If you would like to use the engine on windows, these codes can help you a lot.
 * **WindowsEmbeddingDemo:** This is a minimal test application which embeds the engine. This is a good starting point to understand how embedding works.
-* **WindowsTestApp:** This is a test application for the engine. In the application you can find examples for a lot of use cases. You can create 2D parametric drawings with this application.
