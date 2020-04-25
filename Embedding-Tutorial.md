@@ -40,7 +40,7 @@ This interface is responsible for platform-dependent event handler implementatio
 
 Later, you have to implement two types of handlers:
 * **OnContextMenu:** The engine calls these function when a context menu should appear over the blank area, or over a node or slot.
-* **OnDoubleClick:** The engine calls this function when the user double clicks on an empty canvas area.
+* **OnDoubleClick:** The engine calls this function when the user double clicks on the blank area.
 * **OnParameterSettings:** The engine calls this function if a node parameter settings dialog should appear.
 
 ```cpp
