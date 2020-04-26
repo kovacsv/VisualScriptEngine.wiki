@@ -54,8 +54,6 @@ public:
     }
 
     virtual NUIE::UICommandPtr OnContextMenu (
-        NUIE::NodeUIManager& uiManager,
-        NUIE::NodeUIEnvironment& uiEnvironment,
         const NUIE::Point& position,
         const NUIE::UICommandStructure& commands) override
     {
@@ -63,8 +61,6 @@ public:
     }
 
     virtual NUIE::UICommandPtr OnContextMenu (
-        NUIE::NodeUIManager& uiManager,
-        NUIE::NodeUIEnvironment& env,
         const NUIE::Point& position,
         const NUIE::UINodePtr& uiNode,
         const NUIE::UICommandStructure& commands) override
@@ -73,8 +69,6 @@ public:
     }
 
     virtual NUIE::UICommandPtr OnContextMenu (
-        NUIE::NodeUIManager& uiManager,
-        NUIE::NodeUIEnvironment& env,
         const NUIE::Point& position,
         const NE::OutputSlotPtr& outputSlot,
         const NUIE::UICommandStructure& commands) override
@@ -83,8 +77,6 @@ public:
     }
 
     virtual NUIE::UICommandPtr OnContextMenu (
-        NUIE::NodeUIManager& uiManager,
-        NUIE::NodeUIEnvironment& env,
         const NUIE::Point& position,
         const NE::InputSlotPtr& inputSlot,
         const NUIE::UICommandStructure& commands) override
@@ -92,22 +84,18 @@ public:
         return nullptr;
     }
 
-    virtual void OnDoubleClick (
-        NUIE::NodeUIManager& uiManager,
-        NUIE::NodeUIEnvironment& env,
-        const NUIE::Point& position) override
-    {
-
-    }
-
     virtual NUIE::UICommandPtr OnContextMenu (
-        NUIE::NodeUIManager& uiManager,
-        NUIE::NodeUIEnvironment& env,
         const NUIE::Point& position,
         const NUIE::UINodeGroupPtr& group,
         const NUIE::UICommandStructure& commands) override
     {
         return nullptr;
+    }
+
+    virtual void OnDoubleClick (
+        const NUIE::Point& position) override
+    {
+
     }
 
     virtual bool OnParameterSettings (
