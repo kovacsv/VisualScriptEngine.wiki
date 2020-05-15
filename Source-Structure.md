@@ -3,6 +3,7 @@
 The source contains the following folders:
 * **Documentation:** Here you can find some documentation related stuff, like images.
 * **Sources:** The source code. See the following sections for details.
+* **Tools:** Various tools for the project.
 
 ## Source Modules
 
