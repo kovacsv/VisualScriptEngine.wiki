@@ -2,12 +2,11 @@
 
 The source contains the following folders:
 * **Documentation:** Here you can find some documentation related stuff, like images.
-* **Make:** Everything related to building the engine. No source code found here.
-* **Source:** The source code. See the following sections for details.
+* **Sources:** The source code. See the following sections for details.
 
 ## Source Modules
 
-You can find some subfolders under the **Source** folder. Every folder contains a separate compilation unit (module).
+You can find some subfolders under the **Sources** folder. Every folder contains a separate compilation unit (module).
 
 ### Core Modules
 
