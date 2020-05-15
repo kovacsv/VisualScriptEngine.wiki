@@ -1,16 +1,27 @@
 ## Building on Windows
 
-### Visual Studio 2017
+### Visual Studio 2017/2019
 
-* Generate project files with cmake to the `Build` directory.
-* Open the solution from `Build\VisualScriptEngine.sln`.
+* Generate project files with cmake to the Build directory.
+  * Visual Studio 2017: `cmake -G "Visual Studio 15 2017 Win64" ..`
+  * Visual Studio 2019: `cmake -G "Visual Studio 16 2019" -A "x64"`
+* Open the solution from Build\VisualScriptEngine.sln.
 * Build the solution.
+
+Example for generating project:
+```
+mkdir Build
+cd Build
+cmake -G "Visual Studio 15 2017 Win64" ..
+cd ..
+```
 
 ### Other compilers
 
 The following compilers are tested for the core modules.
 * Windows
   * Visual Studio 2017
+  * Visual Studio 2019
 * Linux
   * gcc-7
   * clang-5.0
