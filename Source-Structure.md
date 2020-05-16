@@ -11,8 +11,8 @@ You can find some subfolders under the **Sources** folder. Every folder contains
 
 ### Core Modules
 
-* **NodeEngine:** This module contains the code for the main engine. It implements the main logical and persistance layer of the application. No User Interface related codes found here.
-* **NodeUIEngine:** This module is responsible for User Interface and Event handling. It is a platform independent layer, every platform specific operation is handled by interfaces.
+* **NodeEngine:** This module contains the code for the main engine. It implements the main logical and persistance layer of the application.
+* **NodeUIEngine:** This module is responsible for User Interface and Event handling. This is a platform independent layer, every platform specific operation is handled by interfaces.
 * **BuiltInNodes:** This is an optional module which contains some basic functionality. It is highly recommended to use this module in your application because it contains implementations for the most common use cases.
 
 ### Test Modules
@@ -23,3 +23,4 @@ You can find some subfolders under the **Sources** folder. Every folder contains
 ### Application Modules
 * **WindowsAppSupport:** This module contains some windows implementations of the required interfaces. If you would like to use the engine on windows, these codes can help you a lot.
 * **WindowsEmbeddingDemo:** This is a minimal test application which embeds the engine. This is a good starting point to understand how embedding works.
+
