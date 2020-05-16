@@ -8,7 +8,7 @@
 * Open the solution from Build\VisualScriptEngine.sln.
 * Build the solution.
 
-Example for generating project:
+Example for generating a Visual Studio project:
 ```
 mkdir Build
 cd Build
