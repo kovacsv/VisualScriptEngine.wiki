@@ -16,7 +16,7 @@ cmake -G "Visual Studio 15 2017 Win64" ..
 cd ..
 ```
 
-### Other compilers
+## Other compilers
 
 The following compilers are tested for the core modules.
 * Windows
