@@ -1,4 +1,4 @@
-In this tutorial we will learn how to create a simple application which embeds VisualScriptEngine. Before reading this tutorial I highly recommend you to understand the [[Source Structure]].
+In this tutorial you can learn how to create a simple application which embeds VisualScriptEngine. Before reading this tutorial I highly recommend you to understand the [[Source Structure]].
 
 ## Building the Engine
 
@@ -36,7 +36,7 @@ This interface is responsible for all drawing operations. You have to implement 
 
 ### NUIE::EventHandlers
 
-This interface is responsible for platform-dependent event handler implementations. The engine can call these functions anytime during user interactions. For this tutorial it is completely OK if we provide the default implementation for all of the functions.
+This interface is responsible for platform-dependent event handler implementations. The engine can call these functions anytime during user interactions. For this tutorial it is completely fine if you provide the default implementation for all of the functions.
 
 Later, you have to implement two types of handlers:
 * **OnContextMenu:** The engine calls these function when a context menu should appear over the blank area, or over a node, a group or a slot.
