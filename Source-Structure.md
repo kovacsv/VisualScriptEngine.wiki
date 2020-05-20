@@ -53,3 +53,4 @@ Module responsibilities:
   * Context menu commands.
   * Copy/paste.
   * Undo/redo.
+* Support for easy embedding.
