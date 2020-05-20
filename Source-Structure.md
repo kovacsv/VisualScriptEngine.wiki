@@ -17,14 +17,14 @@ You can find some subfolders under the **Sources** folder. Every folder contains
 * **NodeUIEngine:** This module is responsible for User Interface and Event handling. This is a platform independent layer, every platform specific operation is handled by interfaces.
 * **BuiltInNodes:** This is an optional module which contains some basic functionality. It is highly recommended to use this module in your application because it contains implementations for the most common use cases.
 
+### Application Modules
+* **WindowsAppSupport:** This module contains some windows implementations of the required interfaces. If you would like to use the engine on windows, these codes can help you a lot.
+* **WindowsEmbeddingDemo:** This is a minimal test application which embeds the engine. This is a good starting point to understand how embedding works.
+
 ### Test Modules
 
 * **TestFramework:** This is a very simple unit testing framework used by the tests.
 * **NodeEngineTest:** This is a platform independent automated test executable for all of the core modules.
-
-### Application Modules
-* **WindowsAppSupport:** This module contains some windows implementations of the required interfaces. If you would like to use the engine on windows, these codes can help you a lot.
-* **WindowsEmbeddingDemo:** This is a minimal test application which embeds the engine. This is a good starting point to understand how embedding works.
 
 ## NodeEngine
 
