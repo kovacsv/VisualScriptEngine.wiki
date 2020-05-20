@@ -11,7 +11,7 @@ These are the most important concepts:
 * **Slot:** A slot is where you can connect other nodes to make the data flow through the whole graph. Input slots are always on the left side of the node, and output slots are always on the right side.
 * **Connection:** A connection represents the data flow between nodes. Connections are always connected to slots.
 
-The below example shows a possible visualization of a node. The node name is _Addition_,  _A_ and _B_ are input slots, _Result_ is an output slot.
+The below example shows a possible visualization of a node. The node name is _Addition_,  _A_ and _B_ are input slots and _Result_ is an output slot.
 
 ![Node](https://github.com/kovacsv/VisualScriptEngine/blob/master/Documentation/Technical/NodeExample.png)
 
