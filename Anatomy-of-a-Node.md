@@ -1,6 +1,6 @@
 ## Introduction
 
-Nodes are the most important object in the engine. You can create your own nodes to extend the functionality. You can define the visualization and almost all kind of behaviour of a node.
+Nodes are the most important objects in the engine. You can create your own nodes to extend the functionality. You can define the visualization and almost all kind of behaviour of a node.
 
 A node is a black box for the engine. The engine doesn't know anything about the internal calculations, it just calls the node functions when they are needed.
 
