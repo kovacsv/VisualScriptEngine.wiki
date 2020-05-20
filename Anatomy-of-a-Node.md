@@ -14,3 +14,83 @@ These are the most important concepts:
 The below example shows a possible visualization of a node. The node name is _Addition_,  _A_ and _B_ are input slots, _Result_ is an output slot.
 
 ![Node](https://github.com/kovacsv/VisualScriptEngine/blob/master/Documentation/Technical/NodeExample.png)
+
+## Implementing a Node
+
+```cpp
+class MyNode : public BI::BasicUINode
+{
+    DYNAMIC_SERIALIZABLE (MyNode);
+
+public:
+    MyNode ()
+    {
+    }
+
+    MyNode (const NE::String& name, const NUIE::Point& position) :
+        BI::BasicUINode (name, position)
+    {
+    }
+
+    virtual ~MyNode ()
+    {
+    }
+
+    virtual void Initialize () override
+    {
+        RegisterUIInputSlot (NUIE::UIInputSlotPtr (new NUIE::UIInputSlot (
+            NE::SlotId ("a"), NE::String (L"A"), NE::ValuePtr (new NE::DoubleValue (0.0)),
+            NE::OutputSlotConnectionMode::Single
+        )));
+        RegisterUIInputSlot (NUIE::UIInputSlotPtr (new NUIE::UIInputSlot (
+            NE::SlotId ("b"), NE::String (L"B"), NE::ValuePtr (new NE::DoubleValue (0.0)),
+            NE::OutputSlotConnectionMode::Single
+        )));
+        RegisterUIOutputSlot (NUIE::UIOutputSlotPtr (new NUIE::UIOutputSlot (
+            NE::SlotId ("result"), NE::String (L"Result")
+        )));
+    }
+
+    virtual NE::ValueConstPtr Calculate (NE::EvaluationEnv& env) const override
+    {
+        NE::ValueConstPtr aValue = EvaluateInputSlot (NE::SlotId ("a"), env);
+        NE::ValueConstPtr bValue = EvaluateInputSlot (NE::SlotId ("b"), env);
+        if (!NE::IsSingleType<NE::NumberValue> (aValue) ||
+            !NE::IsSingleType<NE::NumberValue> (bValue))
+        {
+            return nullptr;
+        }
+
+        double aDouble = NE::NumberValue::ToDouble (aValue);
+        double bDouble = NE::NumberValue::ToDouble (bValue);
+        return NE::ValueConstPtr (new NE::DoubleValue (aDouble + bDouble));
+    }
+
+    virtual void RegisterParameters (NUIE::NodeParameterList& parameterList) const override
+    {
+        BasicUINode::RegisterParameters (parameterList);
+        NUIE::RegisterSlotDefaultValueNodeParameter<MyNode, NE::DoubleValue> (
+            parameterList, L"A", NUIE::ParameterType::Double, NE::SlotId ("a")
+        );
+        NUIE::RegisterSlotDefaultValueNodeParameter<MyNode, NE::DoubleValue> (
+            parameterList, L"B", NUIE::ParameterType::Double, NE::SlotId ("b")
+        );
+    }
+
+    virtual NE::Stream::Status Read (NE::InputStream& inputStream) override
+    {
+        NE::ObjectHeader header (inputStream);
+        BasicUINode::Read (inputStream);
+        return inputStream.GetStatus ();
+    }
+
+    virtual NE::Stream::Status Write (NE::OutputStream& outputStream) const override
+    {
+        NE::ObjectHeader header (outputStream, serializationInfo);
+        BasicUINode::Write (outputStream);
+        return outputStream.GetStatus ();
+    }
+};
+
+DYNAMIC_SERIALIZATION_INFO (MyNode, 1, "{8DC2C2F6-C1D1-451A-96C5-D64B3DEDB764}");
+```
