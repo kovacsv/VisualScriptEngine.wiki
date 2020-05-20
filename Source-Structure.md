@@ -54,3 +54,11 @@ Module responsibilities:
   * Copy/paste.
   * Undo/redo.
 * Support for easy embedding.
+
+## BuiltInNodes
+
+The BuiltInNodes module implements some basic functionalities to make the library easier to use in another application.
+
+Module responsibilities:
+* Basic nodes (integer, number, boolean, lists, viewer, etc.).
+* Basic layouts for nodes (header, slots, buttons, etc.).
