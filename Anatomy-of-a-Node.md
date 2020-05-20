@@ -1,4 +1,6 @@
-## Basic Concepts
+## Introduction
+
+Nodes are the most important object in the engine. You can create your own nodes to extend the functionality. You can define the visualization and almost all kind of behaviour of a node.
 
 These are the most important concepts:
 * **Node:** A node is basically a black box which can calculate some output values from some input values. It is possible to write a node without input or output values, but usually nodes have both of them.
