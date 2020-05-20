@@ -21,7 +21,7 @@ To implement a node you have to create a new class inherited from `BI::BasicUINo
 * **Initialize**: This function is called when the node is added to the graph. Here you can register input and output slots for the node.
 * **Calculate**: This function is called when the node should calculate its value. Here you can evaluate the values of the input slots and do the calculation based on these values.
 
-The below example shows an example implementation of a node. It registers two input slots and an output slot. It calculates the addition of the two input values and returns the result.
+The below example shows a possible implementation of a node. It registers two input slots and an output slot. It calculates the addition of the two input values and returns the result.
 
 ```cpp
 class MyNode : public BI::BasicUINode
