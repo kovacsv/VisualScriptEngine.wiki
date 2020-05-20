@@ -17,6 +17,10 @@ The below example shows a possible visualization of a node. The node name is _Ad
 
 ## Implementing a Node
 
+To implement a node you have to create a new class inherited from `BI::BasicUINode`. You can implement several functions to modify the behaviour of the node, but there are two mandatory functions.
+* **Initialize**: This function is called when the node is added to the graph. Here you can register input and output slots for the node. Please note that it is called only when a node firstly added. It doesn't called in case of copy/paste or undo.
+* **Calculate**: This function is called when the node should calculate it's value. Here you can evaluate the values of the input slots and do the calculation based on these values.
+
 ```cpp
 class MyNode : public BI::BasicUINode
 {
@@ -64,17 +68,6 @@ public:
         double aDouble = NE::NumberValue::ToDouble (aValue);
         double bDouble = NE::NumberValue::ToDouble (bValue);
         return NE::ValueConstPtr (new NE::DoubleValue (aDouble + bDouble));
-    }
-
-    virtual void RegisterParameters (NUIE::NodeParameterList& parameterList) const override
-    {
-        BasicUINode::RegisterParameters (parameterList);
-        NUIE::RegisterSlotDefaultValueNodeParameter<MyNode, NE::DoubleValue> (
-            parameterList, L"A", NUIE::ParameterType::Double, NE::SlotId ("a")
-        );
-        NUIE::RegisterSlotDefaultValueNodeParameter<MyNode, NE::DoubleValue> (
-            parameterList, L"B", NUIE::ParameterType::Double, NE::SlotId ("b")
-        );
     }
 
     virtual NE::Stream::Status Read (NE::InputStream& inputStream) override
