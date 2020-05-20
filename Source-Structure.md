@@ -28,7 +28,7 @@ You can find some subfolders under the **Sources** folder. Every folder contains
 
 The NodeEngine module is responsible for storing the graph and do basic operations on it.
 
-Module responsibilites:
+Module responsibilities:
 * Node graph operations:
   * Add/delete nodes.
   * Connect/disconnect nodes.
@@ -39,3 +39,17 @@ Module responsibilites:
   * Detecting cycles in graph.
 * Serialization.
 * Localization.
+
+## NodeUIEngine
+
+The NodeUIEngine module is responsible for the visualization logic. This is a still platform independent layer, but it works with visualization related entities. Every platform dependent functionality is implemented outside this module, and they are communicating through interfaces.
+
+Module responsibilities:
+* Drawing of nodes and connections.
+* Store the result drawing in a platform independent data structure.
+* Handling user interactions:
+  * Navigation on the canvas.
+  * Mouse and keyboard events.
+  * Context menu commands.
+  * Copy/paste.
+  * Undo/redo.
