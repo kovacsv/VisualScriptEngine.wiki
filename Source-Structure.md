@@ -28,7 +28,7 @@ You can find some subfolders under the **Sources** folder. Every folder contains
 
 The NodeEngine module is responsible for storing the graph and do basic operations on it.
 
-Responsibilites:
+Module responsibilites:
 * Node graph operations:
   * Add/Delete nodes.
   * Connect/Disconnect nodes.
