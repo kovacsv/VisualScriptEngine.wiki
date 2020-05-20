@@ -129,8 +129,8 @@ class MyNodeUIEnvironment : public NUIE::NodeUIEnvironment
 public:
     MyNodeUIEnvironment () :
         NUIE::NodeUIEnvironment (),
-        stringSettings (L'.', L',', 2),
-        skinParams (),
+        stringSettings (NE::GetDefaultStringSettings ()),
+        skinParams (NUIE::GetDefaultSkinParams ()),
         drawingContext (),
         eventHandlers (),
         evaluationEnv (nullptr)
@@ -190,7 +190,7 @@ public:
 
 private:
     NE::BasicStringSettings     stringSettings;
-    NUIE::DefaultSkinParams     skinParams;
+    NUIE::BasicSkinParams       skinParams;
     MyDrawingContext            drawingContext;
     MyEventHandlers             eventHandlers;
     NE::EvaluationEnv           evaluationEnv;
