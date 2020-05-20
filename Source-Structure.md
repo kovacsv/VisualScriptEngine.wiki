@@ -30,8 +30,8 @@ The NodeEngine module is responsible for storing the graph and do basic operatio
 
 Module responsibilites:
 * Node graph operations:
-  * Add/Delete nodes.
-  * Connect/Disconnect nodes.
+  * Add/delete nodes.
+  * Connect/disconnect nodes.
   * Merge graphs (support for copy/paste and undo/redo).
 * Node graph evaluation:
   * Calculate and cache node values.
