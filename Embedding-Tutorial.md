@@ -131,6 +131,7 @@ public:
         NUIE::NodeUIEnvironment (),
         stringSettings (L'.', L',', 2),
         skinParams (),
+        drawingContext (),
         eventHandlers (),
         evaluationEnv (nullptr),
         nodeEditorControl ()
