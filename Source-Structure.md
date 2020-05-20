@@ -65,4 +65,13 @@ Module responsibilities:
 
 ## WindowsAppSupport
 
-The WindowsAppSupport module implements some platform-dependent functionalities for Windows. It implements several drawing contexts, context menu handling and a basic parameter settings dialog.
+The WindowsAppSupport module implements some platform-dependent functionalities for Windows.
+
+Module responsibilities:
+* Drawing context implementations:
+  * Gdi,
+  * GdiPlus,
+  * DirectX.
+* Context menu handling.
+* Basic dialog for parameter settings.
+* A full enviromnent with all of the above together.
