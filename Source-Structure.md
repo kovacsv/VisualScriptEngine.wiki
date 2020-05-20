@@ -62,3 +62,7 @@ The BuiltInNodes module implements some basic functionalities to make the librar
 Module responsibilities:
 * Basic nodes (integer, number, boolean, lists, viewer, etc.).
 * Basic layouts for nodes (header, slots, buttons, etc.).
+
+## WindowsAppSupport
+
+The WindowsAppSupport module implements some platform-dependent functionalities for Windows. It implements several drawing contexts, context menu handling and a basic parameter settings dialog.
