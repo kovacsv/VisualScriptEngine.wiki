@@ -31,15 +31,18 @@ class MyNode : public BI::BasicUINode
 public:
     MyNode ()
     {
+    
     }
 
     MyNode (const NE::String& name, const NUIE::Point& position) :
         BI::BasicUINode (name, position)
     {
+    
     }
 
     virtual ~MyNode ()
     {
+    
     }
 
     virtual void Initialize () override
