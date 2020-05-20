@@ -11,7 +11,7 @@ You can find some subfolders under the **Sources** folder. Every folder contains
 
 ### Core Modules
 
-* **NodeEngine:** This module contains the code for the main engine. It implements the main logical and persistance layer of the application.
+* **NodeEngine:** This module contains the code for the main engine. It implements the main logical and persistence layer of the application.
 * **NodeUIEngine:** This module is responsible for User Interface and Event handling. This is a platform independent layer, every platform specific operation is handled by interfaces.
 * **BuiltInNodes:** This is an optional module which contains some basic functionality. It is highly recommended to use this module in your application because it contains implementations for the most common use cases.
 
@@ -24,3 +24,18 @@ You can find some subfolders under the **Sources** folder. Every folder contains
 * **WindowsAppSupport:** This module contains some windows implementations of the required interfaces. If you would like to use the engine on windows, these codes can help you a lot.
 * **WindowsEmbeddingDemo:** This is a minimal test application which embeds the engine. This is a good starting point to understand how embedding works.
 
+# NodeEngine
+
+The NodeEngine module is responsible for storing the graph and do basic operations on it.
+
+Responsibilites:
+* Serialization.
+* Localization.
+* Node graph operations:
+  * Add/Delete nodes.
+  * Connect/Disconnect nodes.
+  * Merge graphs (support for copy/paste and undo/redo).
+* Node graph evaluation:
+  * Calculate and cache node values.
+  * Invalidate node values automatically on any change.
+  * Detecting cycles in graph.
