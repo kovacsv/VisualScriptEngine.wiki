@@ -133,8 +133,7 @@ public:
         skinParams (),
         drawingContext (),
         eventHandlers (),
-        evaluationEnv (nullptr),
-        nodeEditorControl ()
+        evaluationEnv (nullptr)
     {
     
     }
