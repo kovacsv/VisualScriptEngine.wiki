@@ -7,9 +7,9 @@ The source contains the following folders:
 
 ## Source Modules
 
-<img align="right" src="https://github.com/kovacsv/VisualScriptEngine/blob/master/Documentation/Technical/VisualScriptEngineArchitecture.png">
-
 You can find some subfolders under the **Sources** folder. Every folder contains a separate compilation unit (module).
+
+[[https://github.com/kovacsv/VisualScriptEngine/blob/master/Documentation/Technical/VisualScriptEngineArchitecture.png]]
 
 ### Core Modules
 
