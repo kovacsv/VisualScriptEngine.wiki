@@ -20,13 +20,13 @@ Of course you can skip this step, and use the sources directly in your applicati
 
 First of all you have to include the `NUIE_NodeEditor.hpp` file in your application. The next step is to implement the below platform dependent interfaces to make the engine well integrated with your system.
 
-### NUIE::StringSettings
+### NUIE::StringConverter
 
-This interface is responsible for providing rules for string conversions inside nodes. There is a default implementation called `NE::DefaultStringSettings`.
+This interface is responsible for providing rules for string conversions inside nodes. There is a default implementation accessible by the call `NE::GetDefaultStringConverter ()`.
 
 ### NUIE::SkinParams
 
-This interface is responsible for the theme of the drawing. You can set colors, fonts, line weights and so on. There is a default implementation called `NUIE::DefaultSkinParams`. You can use this if you don't want to customize the look of the drawings.
+This interface is responsible for the theme of the drawing. You can set colors, fonts, line weights and so on. There is a default implementation accessible by the call `NUIE::GetDefaultSkinParams ()`. You can use this if you don't want to customize the look of the drawings.
 
 ### NUIE::DrawingContext
 
@@ -39,7 +39,7 @@ This interface is responsible for all drawing operations. You have to implement 
 This interface is responsible for platform-dependent event handler implementations. The engine can call these functions anytime during user interactions. For this tutorial it is completely OK if we provide the default implementation for all of the functions.
 
 Later, you have to implement two types of handlers:
-* **OnContextMenu:** The engine calls these function when a context menu should appear over the blank area, or over a node or slot.
+* **OnContextMenu:** The engine calls these function when a context menu should appear over the blank area, or over a node, a group or a slot.
 * **OnDoubleClick:** The engine calls this function when the user double clicks on the blank area.
 * **OnParameterSettings:** The engine calls this function if a node or group parameter settings dialog should appear.
 
