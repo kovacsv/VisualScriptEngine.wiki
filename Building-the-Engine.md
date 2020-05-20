@@ -28,3 +28,7 @@ The following compilers are tested for the core modules.
 * OSX
   * XCode 10
   * XCode 11
+
+## Warning Level
+
+All codes are compiling with the maximum warning level on every compilers.
