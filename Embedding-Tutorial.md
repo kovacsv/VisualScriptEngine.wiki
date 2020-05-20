@@ -50,44 +50,44 @@ public:
     MyEventHandlers () :
         NUIE::EventHandlers ()
     {
-    
+
     }
 
-    virtual NUIE::UICommandPtr OnContextMenu (
+    virtual NUIE::MenuCommandPtr OnContextMenu (
         const NUIE::Point& position,
-        const NUIE::UICommandStructure& commands) override
+        const NUIE::MenuCommandStructure& commands) override
     {
         return nullptr;
     }
 
-    virtual NUIE::UICommandPtr OnContextMenu (
+    virtual NUIE::MenuCommandPtr OnContextMenu (
         const NUIE::Point& position,
         const NUIE::UINodePtr& uiNode,
-        const NUIE::UICommandStructure& commands) override
+        const NUIE::MenuCommandStructure& commands) override
     {
         return nullptr;
     }
 
-    virtual NUIE::UICommandPtr OnContextMenu (
+    virtual NUIE::MenuCommandPtr OnContextMenu (
         const NUIE::Point& position,
-        const NE::OutputSlotPtr& outputSlot,
-        const NUIE::UICommandStructure& commands) override
+        const NUIE::UIOutputSlotConstPtr& inputSlot,
+        const NUIE::MenuCommandStructure& commands) override
     {
         return nullptr;
     }
 
-    virtual NUIE::UICommandPtr OnContextMenu (
+    virtual NUIE::MenuCommandPtr OnContextMenu (
         const NUIE::Point& position,
-        const NE::InputSlotPtr& inputSlot,
-        const NUIE::UICommandStructure& commands) override
+        const NUIE::UIInputSlotConstPtr& inputSlot,
+        const NUIE::MenuCommandStructure& commands) override
     {
         return nullptr;
     }
 
-    virtual NUIE::UICommandPtr OnContextMenu (
+    virtual NUIE::MenuCommandPtr OnContextMenu (
         const NUIE::Point& position,
         const NUIE::UINodeGroupPtr& group,
-        const NUIE::UICommandStructure& commands) override
+        const NUIE::MenuCommandStructure& commands) override
     {
         return nullptr;
     }
@@ -99,15 +99,15 @@ public:
     }
 
     virtual bool OnParameterSettings (
-        NUIE::NodeParameterAccessorPtr paramAccessor,
+        NUIE::ParameterInterfacePtr paramAccessor,
         const NUIE::UINodePtr& uiNode) override
     {
         return false;
     }
 
     virtual bool OnParameterSettings (
-        NUIE::NodeParameterAccessorPtr paramAccessor,
-        const NUIE::UINodeGroupPtr& group) override
+        NUIE::ParameterInterfacePtr paramAccessor,
+        const NUIE::UINodeGroupPtr& uiGroup) override
     {
         return false;
     }
@@ -129,30 +129,30 @@ class MyNodeUIEnvironment : public NUIE::NodeUIEnvironment
 public:
     MyNodeUIEnvironment () :
         NUIE::NodeUIEnvironment (),
-        stringSettings (NE::GetDefaultStringSettings ()),
+        stringConverter (NE::GetDefaultStringConverter ()),
         skinParams (NUIE::GetDefaultSkinParams ()),
         drawingContext (),
         eventHandlers (),
         evaluationEnv (nullptr)
     {
-    
+
     }
 
-    virtual const NE::StringSettings& GetStringSettings () override
+    virtual const NE::StringConverter& GetStringConverter () override
     {
-        return stringSettings;
+        return stringConverter;
     }
 
-    virtual NUIE::SkinParams& GetSkinParams () override
+    virtual const NUIE::SkinParams& GetSkinParams () override
     {
         return skinParams;
     }
-    
+
     virtual NUIE::DrawingContext& GetDrawingContext () override
     {
         return drawingContext;
     }
-    
+
     virtual double GetWindowScale () override
     {
         return 1.0;
@@ -165,17 +165,17 @@ public:
 
     virtual void OnEvaluationBegin () override
     {
-        
+
     }
-    
+
     virtual void OnEvaluationEnd () override
     {
-        
+
     }
-    
+
     virtual void OnValuesRecalculated () override
     {
-        
+
     }
 
     virtual void OnRedrawRequested () override
@@ -189,9 +189,9 @@ public:
     }
 
 private:
-    NE::BasicStringSettings     stringSettings;
+    NE::BasicStringConverter    stringConverter;
     NUIE::BasicSkinParams       skinParams;
-    MyDrawingContext            drawingContext;
+    NUIE::NullDrawingContext    drawingContext;
     MyEventHandlers             eventHandlers;
     NE::EvaluationEnv           evaluationEnv;
 };
