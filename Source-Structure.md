@@ -18,6 +18,7 @@ You can find some subfolders under the **Sources** folder. Every folder contains
 * **BuiltInNodes:** This is an optional module which contains some basic functionality. It is highly recommended to use this module in your application because it contains implementations for the most common use cases.
 
 ### Application Modules
+* **WindowsEmbeddingTutorial:** This module contains the source code for the [[Embedding Tutorial]] page.
 * **WindowsAppSupport:** This module contains some windows implementations of the required interfaces. If you would like to use the engine on windows, these codes can help you a lot.
 * **WindowsEmbeddingDemo:** This is a minimal test application which embeds the engine. This is a good starting point to understand how embedding works.
 
