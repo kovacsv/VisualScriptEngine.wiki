@@ -34,7 +34,7 @@ This interface is responsible for all drawing operations. You have to implement 
 
 **Important note:** The context should be offscreen, because the engine usually draws on this context outside of the paint event. You should blit the content of this context in your applications paint event when the engine notifies you that the drawing is ready.
 
-### NUIE::EventHandlers
+### NUIE::EventHandler
 
 This interface is responsible for platform-dependent event handler implementations. The engine can call these functions anytime during user interactions. For this tutorial it is completely fine if you provide the default implementation for all of the functions.
 
@@ -44,11 +44,11 @@ Later, you have to implement two types of handlers:
 * **OnParameterSettings:** The engine calls this function if a node or group parameter settings dialog should appear.
 
 ```cpp
-class MyEventHandlers : public NUIE::EventHandlers
+class MyEventHandler : public NUIE::EventHandler
 {
 public:
-    MyEventHandlers () :
-        NUIE::EventHandlers ()
+    MyEventHandler () :
+        NUIE::EventHandler ()
     {
 
     }
@@ -132,7 +132,7 @@ public:
         stringConverter (NE::GetDefaultStringConverter ()),
         skinParams (NUIE::GetDefaultSkinParams ()),
         drawingContext (),
-        eventHandlers (),
+        eventHandler (),
         evaluationEnv (nullptr)
     {
 
@@ -183,16 +183,16 @@ public:
 
     }
 
-    virtual NUIE::EventHandlers& GetEventHandlers () override
+    virtual NUIE::EventHandler& GetEventHandler () override
     {
-        return eventHandlers;
+        return eventHandler;
     }
 
 private:
     NE::BasicStringConverter    stringConverter;
     NUIE::BasicSkinParams       skinParams;
     NUIE::NullDrawingContext    drawingContext;
-    MyEventHandlers             eventHandlers;
+    MyEventHandler              eventHandler;
     NE::EvaluationEnv           evaluationEnv;
 };
 ```
