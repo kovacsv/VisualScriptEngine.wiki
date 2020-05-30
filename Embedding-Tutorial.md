@@ -116,7 +116,7 @@ public:
 
 ### NUIE::ClipboardHandler
 
-This interface is responsible for handling clipboard operations. The application should store and retrieve clipboard data through this interface. A default in-memory implementation is available as `NUIE::InMemoryClipboardHandler`.
+This interface is responsible for handling clipboard operations. The application should store and retrieve clipboard data through this interface. A default in-memory implementation is available as `NUIE::InMemoryClipboardHandler`. It doesn't use the real clipboard, just stores the data in the memory.
 
 ### NUIE::NodeUIEnvironment
 
@@ -192,12 +192,18 @@ public:
         return eventHandler;
     }
 
+    virtual NUIE::ClipboardHandler& GetClipboardHandler () override
+    {
+        return clipboardHandler;
+    }
+
 private:
-    NE::BasicStringConverter    stringConverter;
-    NUIE::BasicSkinParams       skinParams;
-    NUIE::NullDrawingContext    drawingContext;
-    MyEventHandler              eventHandler;
-    NE::EvaluationEnv           evaluationEnv;
+    NE::BasicStringConverter        stringConverter;
+    NUIE::BasicSkinParams           skinParams;
+    NUIE::NullDrawingContext        drawingContext;
+    MyEventHandler                  eventHandler;
+    NUIE::InMemoryClipboardHandler  clipboardHandler;
+    NE::EvaluationEnv               evaluationEnv;
 };
 ```
 
