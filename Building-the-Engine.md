@@ -16,6 +16,21 @@ cmake -G "Visual Studio 15 2017 Win64" ..
 cd ..
 ```
 
+### Xcode
+
+* Generate project files with cmake to the Build directory.
+  * Visual Studio 2017: `cmake -G Xcode ..`
+* Open the project from Build\VisualScriptEngine.xcodeproj.
+* Build the solution.
+
+Example for generating an XCode project:
+```
+mkdir Build
+cd Build
+cmake -G Xcode ..
+cd ..
+```
+
 ## Other compilers
 
 The following compilers are tested for the core modules.
