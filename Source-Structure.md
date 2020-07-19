@@ -87,5 +87,5 @@ Module responsibilities:
 The MacOSAppSupportmodule implements some platform-dependent functionalities for MacOS Cocoa applications. This module is in experimental state and is available only in the macos_app_support branch.
 
 Module responsibilities:
-* Event and drawing context implementations for NSView.
+* Event handling and drawing context implementations for NSView.
 * Context menu handling.
