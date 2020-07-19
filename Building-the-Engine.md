@@ -44,6 +44,7 @@ The following compilers are tested for the core modules.
 * OSX
   * XCode 10
   * XCode 11
+  * XCode 12
 
 ## Warning Level
 
