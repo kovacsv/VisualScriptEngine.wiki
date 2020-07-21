@@ -3,9 +3,9 @@
 ### Visual Studio 2017/2019
 
 * Generate project files with cmake to the Build directory.
-  * Visual Studio 2017: `cmake -G "Visual Studio 15 2017 Win64" ..`
-  * Visual Studio 2019: `cmake -G "Visual Studio 16 2019" -A "x64"`
-* Open the solution from Build\VisualScriptEngine.sln.
+  * Command for Visual Studio 2017: `cmake -G "Visual Studio 15 2017 Win64" ..`
+  * Command Visual Studio 2019: `cmake -G "Visual Studio 16 2019" -A "x64"`
+* Open the solution Build\VisualScriptEngine.sln.
 * Build the solution.
 
 Example for generating a Visual Studio project:
@@ -20,7 +20,7 @@ cd ..
 
 * Generate project files with cmake to the Build directory.
   * Command: `cmake -G Xcode ..`
-* Open the project from Build/VisualScriptEngine.xcodeproj.
+* Open the project Build/VisualScriptEngine.xcodeproj.
 * Build the project.
 
 Example for generating an XCode project:
