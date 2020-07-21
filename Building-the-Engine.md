@@ -19,7 +19,7 @@ cd ..
 ### Xcode
 
 * Generate project files with cmake to the Build directory.
-  * Visual Studio 2017: `cmake -G Xcode ..`
+  * Command: `cmake -G Xcode ..`
 * Open the project from Build/VisualScriptEngine.xcodeproj.
 * Build the project.
 
