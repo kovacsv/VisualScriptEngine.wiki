@@ -39,8 +39,11 @@ The following compilers are tested for the core modules.
   * Visual Studio 2019
 * Linux
   * gcc-7
+  * gcc-8
+  * gcc-9
   * clang-7
   * clang-8
+  * clang-9
 * OSX
   * XCode 10
   * XCode 11
