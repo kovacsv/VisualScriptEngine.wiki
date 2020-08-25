@@ -4,7 +4,7 @@
 
 * Generate project files with cmake to the Build directory.
   * Command for Visual Studio 2017: `cmake -G "Visual Studio 15 2017 Win64" ..`
-  * Command Visual Studio 2019: `cmake -G "Visual Studio 16 2019" -A "x64"`
+  * Command for Visual Studio 2019: `cmake -G "Visual Studio 16 2019" -A "x64"`
 * Open the solution Build\VisualScriptEngine.sln.
 * Build the solution.
 
