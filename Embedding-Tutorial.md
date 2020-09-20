@@ -12,7 +12,8 @@ You will need these modules:
 * NodeEngine
 * NodeUIEngine
 * BuiltInNodes (optional, but recommended)
-* WindowsAppSupport (optional, only if you are on windows, and don't want to do a lot of coding yourself)
+* WindowsAppSupport (optional, only on Windows)
+* MacOSAppSupport (optional, only on MacOS)
 
 Of course you can skip this step, and use the sources directly in your application.
 
