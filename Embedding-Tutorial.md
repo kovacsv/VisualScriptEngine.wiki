@@ -39,8 +39,8 @@ This interface is responsible for platform-dependent event handler implementatio
 
 Later, you have to implement two types of handlers:
 * **OnContextMenu:** The engine calls these function when a context menu should appear over the blank area, or over a node, a group or a slot.
-* **OnDoubleClick:** The engine calls this function when the user double clicks on the blank area.
 * **OnParameterSettings:** The engine calls this function if a node or group parameter settings dialog should appear.
+* **OnDoubleClick:** The engine calls this function when the user double clicks on the blank area.
 
 ```cpp
 class MyEventHandler : public NUIE::EventHandler
@@ -53,42 +53,19 @@ public:
     }
 
     virtual NUIE::MenuCommandPtr OnContextMenu (
+        NUIE::EventHandler::ContextMenuType type,
         const NUIE::Point& position,
         const NUIE::MenuCommandStructure& commands) override
     {
         return nullptr;
     }
 
-    virtual NUIE::MenuCommandPtr OnContextMenu (
-        const NUIE::Point& position,
-        const NUIE::UINodePtr& uiNode,
-        const NUIE::MenuCommandStructure& commands) override
+    virtual bool OnParameterSettings (
+        NUIE::EventHandler::ParameterSettingsType type,
+        NUIE::ParameterInterfacePtr paramAccessor,
+        const NUIE::UINodePtr& uiNode) override
     {
-        return nullptr;
-    }
-
-    virtual NUIE::MenuCommandPtr OnContextMenu (
-        const NUIE::Point& position,
-        const NUIE::UIOutputSlotConstPtr& inputSlot,
-        const NUIE::MenuCommandStructure& commands) override
-    {
-        return nullptr;
-    }
-
-    virtual NUIE::MenuCommandPtr OnContextMenu (
-        const NUIE::Point& position,
-        const NUIE::UIInputSlotConstPtr& inputSlot,
-        const NUIE::MenuCommandStructure& commands) override
-    {
-        return nullptr;
-    }
-
-    virtual NUIE::MenuCommandPtr OnContextMenu (
-        const NUIE::Point& position,
-        const NUIE::UINodeGroupPtr& group,
-        const NUIE::MenuCommandStructure& commands) override
-    {
-        return nullptr;
+        return false;
     }
 
     virtual void OnDoubleClick (
@@ -96,20 +73,6 @@ public:
         NUIE::MouseButton mouseButton) override
     {
 
-    }
-
-    virtual bool OnParameterSettings (
-        NUIE::ParameterInterfacePtr paramAccessor,
-        const NUIE::UINodePtr& uiNode) override
-    {
-        return false;
-    }
-
-    virtual bool OnParameterSettings (
-        NUIE::ParameterInterfacePtr paramAccessor,
-        const NUIE::UINodeGroupPtr& uiGroup) override
-    {
-        return false;
     }
 };
 ```
