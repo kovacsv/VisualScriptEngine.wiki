@@ -160,6 +160,16 @@ public:
         return clipboardHandler;
     }
 
+    virtual void OnSelectionChanged (const NUIE::Selection& selection) override
+    {
+
+    }
+
+    virtual void OnUndoStateChanged (const NUIE::UndoState& undoState) override
+    {
+
+    }
+
 private:
     NE::BasicStringConverter        stringConverter;
     NUIE::BasicSkinParams           skinParams;
