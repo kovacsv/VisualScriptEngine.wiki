@@ -21,8 +21,9 @@ You can find some subfolders under the **Sources** folder. Every folder contains
 * **EmbeddingTutorial:** This module contains the source code for the [[Embedding Tutorial]] page. This is a simple ui-less application which embeds the engine.
 * **WindowsAppSupport:** This module contains some windows implementations of the required interfaces. If you would like to use the engine on windows, these codes can help you a lot.
 * **MacOSAppSupport:** This module contains some MacOS implementations of the required interfaces. It is written in Objective-C++ using the Cocoa framework.
-* **WindowsEmbeddingDemo, WindowsEmbeddingDemo2:** This is a minimal test application which embeds the engine. This is a good starting point to understand how embedding works on Windows.
+* **WindowsEmbeddingDemo:** This is a minimal test application which embeds the engine. This is a good starting point to understand how embedding works on Windows.
 * **MacOSEmbeddingDemo:** This is a minimal test application which embeds the engine. This is a good starting point to understand how embedding works on MacOS with a Cocoa-based application.
+* **WindowsReferenceApp:** This is an example application that utilizes all of the features of the engine. It can be used as a reference implementation to check out the capabilities of the engine.
 
 ### Test Modules
 
