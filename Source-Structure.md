@@ -36,9 +36,9 @@ The NodeEngine module is responsible for storing the graph and do basic operatio
 
 Module responsibilities:
 * Node graph operations:
-  * Add/delete nodes.
-  * Connect/disconnect nodes.
-  * Merge graphs (support for copy/paste and undo/redo).
+  * Add/Delete nodes.
+  * Connect/Disconnect nodes.
+  * Merge graphs (support for Copy/Paste and Undo/Redo).
 * Node graph evaluation:
   * Calculate and cache node values.
   * Invalidate node values automatically on any change.
@@ -57,8 +57,8 @@ Module responsibilities:
   * Navigation on the canvas.
   * Mouse and keyboard events.
   * Context menu commands.
-  * Copy/paste.
-  * Undo/redo.
+  * Copy/Paste.
+  * Undo/Redo.
 * Support for easy embedding.
 
 ## BuiltInNodes
@@ -66,7 +66,7 @@ Module responsibilities:
 The BuiltInNodes module implements some basic functionalities to make the library easier to use in another application.
 
 Module responsibilities:
-* Basic nodes (integer, number, boolean, lists, viewer, etc.).
+* Basic nodes (integer, number, boolean, lists, operations, viewer, etc.).
 * Basic layouts for nodes (header, slots, buttons, etc.).
 
 ## WindowsAppSupport
