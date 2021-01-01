@@ -44,6 +44,7 @@ The following compilers are tested for the core modules.
   * clang-7
   * clang-8
   * clang-9
+  * clang-10
 * OSX
   * XCode 10
   * XCode 11
