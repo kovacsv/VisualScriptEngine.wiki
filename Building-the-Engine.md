@@ -8,15 +8,7 @@
 * Open the solution Build\VisualScriptEngine.sln.
 * Build the solution.
 
-Example for generating a Visual Studio 2017 project:
-```
-mkdir Build
-cd Build
-cmake -G "Visual Studio 15 2017 Win64" ..
-cd ..
-```
-
-Example for generating a Visual Studio 2019 project:
+Example for generating a Visual Studio project:
 ```
 mkdir Build
 cd Build
